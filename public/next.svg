@@ -1,0 +1,10 @@
+import Image from 'next/image'
+
+export default function AboutPage() {
+  return (
+    <section>
+      <h1>À propos</h1>
+      <Image src="/profil.jpg" alt="Ma photo" width={200} height={200} />
+    </section>
+  )
+}
